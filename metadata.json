@@ -1,0 +1,6 @@
+{
+  "name": "Cố Đô Huế — Khám phá Du lịch & Ẩm thực",
+  "description": "Trang web tương tác khám phá di sản văn hóa, danh thắng 3D và tinh hoa ẩm thực tỉnh Thừa Thiên Huế dành cho học sinh và du khách.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
